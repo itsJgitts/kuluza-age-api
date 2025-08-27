@@ -21,7 +21,6 @@ Given('I request details for {string} and {string}', async function (name1, name
         .get('/')
         .withQueryParams('name[]', name1)
         .withQueryParams('name[]', name2)
-        .withQueryParams('apikey', 'c9462f6541323a7b91290b26df15429f')
     await this.spec;
 });
 
